@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700;900&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --font-serif: "Noto Serif SC", "Songti SC", serif;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #fbf6ee;
+  --surface: #fffdf8;
+  --text: #221c15;
+  --dim: #7a6a58;
+  --border: #e9dcc8;
+  --accent: #c8401f;
+  --accent-soft: #fbe9e2;
+  --basil: #3e7a4e;
+  --basil-soft: #e6f0e4;
+  --amber: #b97a17;
+  --amber-soft: #faf0da;
+  --radius: 14px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1d1712;
+    --surface: #2a211a;
+    --text: #f5ead9;
+    --dim: #b3a28a;
+    --border: #453729;
+    --accent: #f0704a;
+    --accent-soft: #46281e;
+    --basil: #7cc48d;
+    --basil-soft: #24382a;
+    --amber: #e8b45a;
+    --amber-soft: #3d2f16;
+  }
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
